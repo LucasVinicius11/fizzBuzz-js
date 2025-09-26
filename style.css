@@ -1,0 +1,104 @@
+/* Estilos gerais para a página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+/* Container principal do jogo */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+h1 {
+    color: #1e3a8a; /* Um tom de azul escuro */
+    margin-bottom: 10px;
+}
+
+p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* ===================================== */
+/* ====== ESTILOS ADICIONADOS PARA A CAIXA DE REGRAS ====== */
+.regras-box {
+    background-color: #eef2ff; /* Tom de azul bem claro */
+    border-left: 5px solid #4338ca; /* Borda lateral para destaque */
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    text-align: left; /* Alinha o texto das regras à esquerda para melhor leitura */
+}
+
+.regras-box h3 {
+    margin-top: 0;
+    color: #3730a3; /* Um azul mais escuro para o título */
+}
+
+.regras-box ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.regras-box li {
+    margin-bottom: 8px;
+    color: #444;
+}
+
+/* Remove a margem do último item da lista */
+.regras-box li:last-child {
+    margin-bottom: 0;
+}
+/* ===================================== */
+
+/* Estilo para o campo de input */
+#numeroEntrada {
+    width: 100%;
+    padding: 12px;
+    /* Retirado o margin-top para ajustar o espaçamento com a nova caixa */
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; /* Garante que padding não afete a largura total */
+    font-size: 16px;
+}
+
+/* Estilo para o botão */
+#verificarBtn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #2563eb; /* Um tom de azul vibrante */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#verificarBtn:hover {
+    background-color: #1d4ed8; /* Azul um pouco mais escuro ao passar o mouse */
+}
+
+/* Estilo para a área de resultado */
+#resultado {
+    margin-top: 25px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #1e3a8a;
+    min-height: 30px; /* Evita que o layout "pule" quando o texto aparece */
+}

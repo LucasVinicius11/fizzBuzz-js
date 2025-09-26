@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jogo FizzBuzz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Jogo FizzBuzz</h1>
+      <p>Digite um número inteiro e veja a mágica acontecer!</p>
+
+      <div class="regras-box">
+        <h3>Como funciona?</h3>
+        <ul>
+          <li>
+            Se o número for divisível por <strong>3</strong>, o resultado é
+            <strong>"Fizz"</strong>.
+          </li>
+          <li>
+            Se o número for divisível por <strong>5</strong>, o resultado é
+            <strong>"Buzz"</strong>.
+          </li>
+          <li>
+            Se for divisível por <strong>3 e 5</strong> ao mesmo tempo, o
+            resultado é <strong>"FizzBuzz"</strong>.
+          </li>
+          <li>Caso contrário, o resultado será o próprio número.</li>
+        </ul>
+      </div>
+      <input type="number" id="numeroEntrada" placeholder="Digite um número" />
+      <button id="verificarBtn">Verificar</button>
+
+      <p id="resultado">O resultado aparecerá aqui.</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
